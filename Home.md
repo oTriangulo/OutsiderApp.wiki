@@ -6,8 +6,6 @@ Funcionalidades Principais:
 
 • Posts de Perfis: Usuários podem criar e compartilhar posts sobre suas experiências, incluindo fotos, avaliações e dicas sobre os lugares visitados.
 
-• Conexões Sociais: Facilita a interação entre usuários, permitindo que sigam uns aos outros e se conectem com base em interesses em comum.
-
 • Eventos Locais: Criação e participação em eventos sociais, como meetups e atividades comunitárias, incentivando a interação e o envolvimento local.
 
 • Perfis Personalizados: Permite que os usuários personalizem seus perfis, destacando interesses e hobbies, facilitando a conexão com outras pessoas.
